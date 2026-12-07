@@ -1,4 +1,4 @@
-import Fastify from 'fastify'
+/Users/mateushenrique/Downloads/Captura de Tela 2026-09-07 à(s) 11.21.21.pngimport Fastify from 'fastify'
 import fastifyJwt from '@fastify/jwt'
 import fastifyCors from '@fastify/cors'
 import fastifyHelmet from '@fastify/helmet'
