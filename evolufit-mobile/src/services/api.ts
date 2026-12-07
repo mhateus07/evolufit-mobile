@@ -1,7 +1,8 @@
 import axios from 'axios'
 import AsyncStorage from '@react-native-async-storage/async-storage'
 
-const BASE_URL = 'https://api.evolufitmarmitas.com'
+// Dev: aponta pro IP local do Mac na rede (o iPhone físico não alcança "localhost")
+const BASE_URL = 'http://192.168.3.143:3333'
 
 export const api = axios.create({
   baseURL: BASE_URL,
